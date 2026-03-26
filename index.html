@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Clinic</title>
+</head>
+<body>
+
+    <div class="container"></div>
+
+    <h2 style="font-family: 'Times New Roman', Times, serif;">Appointment Booking Form</h2>
+
+    <form onsubmit="return printSummary()">
+        <!-- Name -->
+        <label for="Fullname">Patient name:</label>
+        <input type="text" id="Fullname"><br>
+
+        <!-- ID number -->
+        <label for="IDnum">ID #:</label>
+        <input type="text" id="IDnum"><br><br>
+
+        <!-- Service -->
+        <label for="Service"> Service:</label>
+        <select id="Service">
+            <option value="Dental Check-up">Dental Check-up (PHP 850)</option>
+            <option value="Eye Check-up">Eye Check-up (PHP 900)</option>
+            <option value="Physical Exam">Physical Exam (PHP 800)</option>
+        </select><br>
+
+        <!-- Number of Sessions -->
+        <label for= "Sessions">Sessions (Max of 3):</label>
+        <input type="number" id="Sessions" min="1" max="3"> <br><br>
+
+        <!-- Type of Customer -->
+        <label for="custType">Customer Type:</label>
+        <select id="custType">
+            <option value="Regular">Regular</option>
+            <option value="PWD/Senior">PWD/Senior</option>
+        </select> <br><br>
+
+        <button type="submit">Book Appointment</button>
+    </form>
+
+    <div id="result"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
